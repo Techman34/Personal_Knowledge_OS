@@ -1,0 +1,9 @@
+.env*.local
+.env
+.next
+node_modules
+dist
+coverage
+*.tsbuildinfo
+dev-*.log
+supabase/.temp
